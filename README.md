@@ -6,7 +6,7 @@ A complete, reproducible, beginner-friendly machine learning project analyzing t
 
 ## Project Overview
 
-Acquiring a new telecom customer costs significantly more than retaining an existing one. This project builds a leak-free binary classification pipeline to predict which customers are likely to churn (`Churn = Yes`), interprets the key churn drivers using **Logistic Regression odds ratios**, and optimizes the decision threshold to catch more at-risk customers for targeted retention campaigns.
+Acquiring a new telecom customer costs significantly more than retaining an existing one. This project builds a leak-free binary classification pipeline to predict which customers are likely to churn (`Churn = Yes`) , interprets the key churn drivers using **Logistic Regression odds ratios**, and optimizes the decision threshold to catch more at-risk customers for targeted retention campaigns.
 
 ## Problem Statement
 
@@ -17,7 +17,7 @@ Given customer demographics, subscribed phone/internet services, contract detail
 1. Merge and validate the three relational telecom dataset files (`churn_data.csv`, `customer_data.csv`, `internet_data.csv`) using `customerID`.
 2. Perform thorough Exploratory Data Analysis (EDA) covering missing values, duplicates, outliers, class imbalance, feature distributions, and correlations.
 3. Build a strictly **leak-free preprocessing pipeline** using `scikit-learn` `ColumnTransformer` and `Pipeline` (fitted only on training data).
-4. Train, tune, and interpret **Logistic Regression** models (baseline, class-weighted, and `GridSearchCV`-tuned) including **VIF multicollinearity checks**, **odds ratios**, and **out-of-fold probability threshold optimization**.
+4. Train, tune, and interpret **Logistic Regression** models (baseline,  class-weighted, and `GridSearchCV`-tuned) including **VIF multicollinearity checks**, **odds ratios**, and **out-of-fold probability threshold optimization**.
 5. Benchmark Logistic Regression fairly against **Decision Tree**, **Random Forest**, and **Gradient Boosting**.
 6. Provide actionable business recommendations to reduce customer churn.
 
